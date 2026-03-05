@@ -8,10 +8,8 @@ class NumberPyramid{
 			for(int j=1; j<=n-i;j++){
 				System.out.print("  ");
 			}
-			int num=1;
 			for(int j=1; j<=i; j++){
-				System.out.print("  "+num+"  ");
-				num++;
+				System.out.print("  "+j+"  ");
 			}
 			System.out.println();
 		}		
@@ -20,13 +18,26 @@ class NumberPyramid{
 			for(int j=1; j<=i; j++){
 				System.out.print("  ");
 			}
-			int num=1;
+		
 			for(int j=1; j <=n-i; j++){
-				System.out.print("  "+num+"  ");
-				num++;
+				System.out.print("  "+j+"  ");
+				
 			}
 			System.out.println();
 		}
 		
 	}
 }
+
+
+//  Output: 
+			1
+   		    1     2
+		1     2      3
+	     1     2     3     4
+		  1   2     3
+		     1    2
+			 1  
+
+//   TC : O(n^2)
+	SC : O(1)
